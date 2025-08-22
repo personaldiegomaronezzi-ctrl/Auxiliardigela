@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auxiliar Digela - UBS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Auxiliar Digela - UBS</h1>
+    <form id="nutriForm">
+      <label>Nome do paciente:</label>
+      <input type="text" id="nome" required>
+
+      <label>Idade:</label>
+      <input type="number" id="idade" required>
+
+      <label>Sexo:</label>
+      <select id="sexo">
+        <option value="Masculino">Masculino</option>
+        <option value="Feminino">Feminino</option>
+      </select>
+
+      <label>Peso (kg):</label>
+      <input type="number" id="peso" required>
+
+      <label>Altura (cm):</label>
+      <input type="number" id="altura" required>
+
+      <label>Nível de atividade:</label>
+      <select id="atividade">
+        <option value="Sedentário">Sedentário</option>
+        <option value="Leve">Leve</option>
+        <option value="Moderado">Moderado</option>
+        <option value="Intenso">Intenso</option>
+      </select>
+
+      <label>Doenças / Comorbidades:</label>
+      <textarea id="doencas"></textarea>
+
+      <label>Medicamentos em uso:</label>
+      <textarea id="medicamentos"></textarea>
+
+      <label>Exames recentes (alterações importantes):</label>
+      <textarea id="exames"></textarea>
+
+      <label>Hábitos alimentares / preferências:</label>
+      <textarea id="habitos"></textarea>
+
+      <label>Observações pessoais da nutricionista:</label>
+      <textarea id="observacoes"></textarea>
+
+      <button type="submit">Gerar Dieta</button>
+    </form>
+
+    <div id="resultado"></div>
+  </div>
+  <script src="digla.js"></script>
+</body>
+</html>
